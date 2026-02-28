@@ -1,4 +1,4 @@
-@NET_Ecommerce.WebAPI_HostAddress = http://localhost:5287
+@NET_Ecommerce.WebAPI_HostAddress = http://localhost:5000
 
 GET {{NET_Ecommerce.WebAPI_HostAddress}}/weatherforecast/
 Accept: application/json

@@ -6,4 +6,16 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Entities\Identity\" />
+    <Folder Include="Entities\Cart\" />
+    <Folder Include="Entities\CMS\" />
+    <Folder Include="Entities\ReviewRating\" />
+    <Folder Include="Entities\Promotion\" />
+    <Folder Include="Entities\Shipping\" />
+    <Folder Include="Entities\Payment\" />
+    <Folder Include="Entities\Wishlist\" />
+    <Folder Include="Entities\User\" />
+  </ItemGroup>
+
 </Project>
